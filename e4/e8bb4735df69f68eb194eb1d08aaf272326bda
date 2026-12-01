@@ -1,0 +1,19 @@
+README.md
+  s_e4f6c1f919b534::t_a9e8cdd946d560 1122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "e4e8bb4735df69f68eb194eb1d08aaf272326bda",
+  "prompts": {},
+  "sessions": {
+    "s_e4f6c1f919b534": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9ace62b4-2f3b-432e-9676-377c7c137e8f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Naval Bhandari <navs92@hotmail.com>"
+    }
+  }
+}
